@@ -11,14 +11,14 @@
         <maven.compiler.source>26</maven.compiler.source>
         <maven.compiler.target>26</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <jep.version>4.2.2</jep.version>
+        <jep.version>4.4.0</jep.version>
     </properties>
 
     <dependencies>
        <dependency>
 			<groupId>org.ninia</groupId>
 			<artifactId>jep</artifactId>
-			<version>4.4.0</version>
+			<version>${jep.version}</version>
 		</dependency>
     </dependencies>
 
