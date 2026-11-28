@@ -139,7 +139,12 @@ Order Total: 4500.00
 Discount:    450.00
 Final Price: 4050.00
 ```
-
+### Docker Execution
+ ```bash
+1. mvn clean package 
+2. docker build -t jep-pricing-engine . 
+3. docker run --rm -i jep-pricing-engine
+ ```
 ---
 
 ## Writing rule scripts
