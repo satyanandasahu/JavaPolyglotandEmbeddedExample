@@ -143,6 +143,14 @@ Discount:    450.00
 Final Price: 4050.00
 ```
 
+### Docker 
+```bash
+1. mvn clean package dependency:copy-dependencies -DoutputDirectory=target/lib
+2. docker build -t graalvm-pricing-engine .
+3. docker run --rm -i graalvm-pricing-engine
+
+```
+
 ---
 
 ## Writing rule scripts
